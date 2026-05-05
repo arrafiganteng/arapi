@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio Arafi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #0f1722;
+            color: white;
+        }
+        header {
+            background: #1e293b;
+            text-align: center;
+            padding: 30px;
+        }
+        header img {
+            width:  150px;
+            border-radius: 90%;
+            border: 3px solid #38bdf8;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #38bdf8;
+        }
+        .card {
+            background: #1e293b;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        /* GALERI FOTO */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 10px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+            height: 400px;
+            transition: 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #020617;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="free.jpg" alt="Foto Arafi">
+    <h1>ARAFI DZULFIQIRI SANTINO</h1>
+    <p>PELAJAR DI SMK FATAHILLAH CILEUNGSI</p>
+</header>
+
+<section>
+    <h2>Tentang Saya</h2>
+  
+    <div class="card">
+      <h4>saya arafi dzulfiqri santino pelajar smk fatahillah cileungsi
+    dan saya pindhaan dari jakarta pusat,tujuan saya bersekolah di sini
+    ingi lebih mendalami dunia perkodingan
+  </h4>
+</section>
+
+<section>
+    <h2>Pencapaian</h2>
+    <div class="card">
+        <p>Beberapa dokumentasi hasil kerja & pencapaian saya:</p>
+
+        <div class="gallery">
+            
+            <img src="arapi.jpg" alt="foto saya">
+            
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Proyek</h2>
+    <div class="card">
+        <p><b>SIR DONATIUS</b><br>
+        menciptakan donat dengan banyak rasa,seprti rasa matcha,keju mozarela dll🍩</p>
+    </div>
+</section>
+
+<section>
+    <h2>Follow me</h2>
+<a href="https://www.instagram.com/dj_ohim4?igsh=cmRnaXowdGhndXk4"target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="40">
+    <p>@santio</p>
+</a>
+</section>
+
+<footer>
+    <p>© 2026 ARAFI DZULFIQRI SANTINO</p>
+</footer>
+
+</body>
+</html>
